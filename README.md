@@ -8,9 +8,9 @@ Entry for the make.fun [One-Line Language Roast](https://make.fun/bounty/u-kienc
 
 ## The entry line
 
-> COBOL is the only language whose retirement plan pays better than its job postings: banks still pay $400 an hour to keep it alive.
+> COBOL retired in 1985 and has been charging banks overtime ever since.
 
-130 characters. The jab is at COBOL itself: a language written off as dead decades ago that banks still cannot replace, so the people who can still read it bill like surgeons.
+70 characters. The jab is at COBOL itself: retired decades ago, still on the clock, and the banks keep paying overtime because they cannot replace it.
 
 ## Run it
 

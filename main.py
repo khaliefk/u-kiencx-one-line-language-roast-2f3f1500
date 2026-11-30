@@ -2,16 +2,13 @@
 """One-Line Language Roast entry for make.fun.
 
 Writes a single roast line to /output/entry.txt.
-The line roasts COBOL: the language that refuses to die and
-now bills banks by the hour for the privilege of keeping it alive.
+The line roasts COBOL: retired in 1985, still on the clock
+charging banks overtime.
 """
 
 import os
 
-ENTRY = (
-    "COBOL is the only language whose retirement plan pays better "
-    "than its job postings: banks still pay $400 an hour to keep it alive."
-)
+ENTRY = "COBOL retired in 1985 and has been charging banks overtime ever since."
 
 
 def main() -> None:
